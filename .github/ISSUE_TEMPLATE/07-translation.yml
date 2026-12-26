@@ -1,5 +1,92 @@
 name: "Translation"
 description: "Incorrect, missing or clipped text in any language"
 title: "[Translation] "
-labels: ["Translation"]
-body: [{"type": "markdown", "attributes": {"value": "Search [existing reports](https://github.com/Soulchip/KOF98-Mega-Edition-Feedback/issues?q=is%3Aissue) first. English, Spanish, Portuguese and Japanese are welcome. **Public report. Do not attach ROMs, BIOS files or personal information.**"}}, {"type": "input", "id": "version", "attributes": {"label": "Game version", "placeholder": "0.6"}, "validations": {"required": true}}, {"type": "input", "id": "system", "attributes": {"label": "Emulator, version and platform", "placeholder": "BlastEm 1.0.0 on Windows 11, or console and cartridge model"}, "validations": {"required": true}}, {"type": "dropdown", "id": "mode", "attributes": {"label": "Game mode or screen", "options": ["Boot / Intro / Title", "Menus / Options", "How to Play / Demo", "Character Select / Order Select", "Team Play", "Single Play", "Team VS", "Single VS", "Practice", "Survivor", "Another Survivor", "Results / Ranking / Credits", "Other / Multiple modes"]}, "validations": {"required": true}}, {"type": "input", "id": "fighters", "attributes": {"label": "Characters, sides and systems", "placeholder": "P1 Kyo (Advanced) vs CPU Terry EX (Extra), round 2"}, "validations": {"required": false}}, {"type": "textarea", "id": "observed", "attributes": {"label": "What happened?"}, "validations": {"required": true}}, {"type": "textarea", "id": "steps", "attributes": {"label": "Steps to reproduce", "description": "Include inputs and timing. If it happened only once, describe what you did immediately before it."}, "validations": {"required": true}}, {"type": "textarea", "id": "expected", "attributes": {"label": "What did you expect?"}, "validations": {"required": true}}, {"type": "textarea", "id": "details", "attributes": {"label": "Language, exact text and proposed correction"}, "validations": {"required": false}}, {"type": "textarea", "id": "evidence", "attributes": {"label": "Screenshots or short video", "description": "Drag and drop a screenshot or paste a video link. Remove personal information."}, "validations": {"required": false}}]
+labels:
+  - "Translation"
+body:
+  -
+    type: "markdown"
+    attributes:
+      value: "Search [existing reports](https://github.com/Soulchip/KOF98-Mega-Edition-Feedback/issues?q=is%3Aissue) first. English, Spanish, Portuguese and Japanese are welcome. **Public report. Do not attach ROMs, BIOS files or personal information.**"
+  -
+    type: "input"
+    id: "version"
+    attributes:
+      label: "Game version"
+      placeholder: "0.6"
+    validations:
+      required: true
+  -
+    type: "input"
+    id: "system"
+    attributes:
+      label: "Emulator, version and platform"
+      placeholder: "BlastEm 1.0.0 on Windows 11, or console and cartridge model"
+    validations:
+      required: true
+  -
+    type: "dropdown"
+    id: "mode"
+    attributes:
+      label: "Game mode or screen"
+      options:
+        - "Boot / Intro / Title"
+        - "Menus / Options"
+        - "How to Play / Demo"
+        - "Character Select / Order Select"
+        - "Team Play"
+        - "Single Play"
+        - "Team VS"
+        - "Single VS"
+        - "Practice"
+        - "Survivor"
+        - "Another Survivor"
+        - "Results / Ranking / Credits"
+        - "Other / Multiple modes"
+    validations:
+      required: true
+  -
+    type: "input"
+    id: "fighters"
+    attributes:
+      label: "Characters, sides and systems"
+      placeholder: "P1 Kyo (Advanced) vs CPU Terry EX (Extra), round 2"
+    validations:
+      required: false
+  -
+    type: "textarea"
+    id: "observed"
+    attributes:
+      label: "What happened?"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "steps"
+    attributes:
+      label: "Steps to reproduce"
+      description: "Include inputs and timing. If it happened only once, describe what you did immediately before it."
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "expected"
+    attributes:
+      label: "What did you expect?"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "details"
+    attributes:
+      label: "Language, exact text and proposed correction"
+    validations:
+      required: false
+  -
+    type: "textarea"
+    id: "evidence"
+    attributes:
+      label: "Screenshots or short video"
+      description: "Drag and drop a screenshot or paste a video link. Remove personal information."
+    validations:
+      required: false
